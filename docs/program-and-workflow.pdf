@@ -1,0 +1,239 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 4156 >>
+stream
+0.960 0.960 0.930 rg 0.00 0.00 612.00 792.00 re f
+0.200 0.430 0.300 rg 0.00 783.00 612.00 9.00 re f
+0.075 0.100 0.090 rg 0.00 430.00 612.00 362.00 re f
+0.710 0.920 0.770 rg 42.00 729.00 24.00 3.00 re f
+0.710 0.920 0.770 rg BT /F2 9 Tf 42.00 702.00 Td (A MINDFUL MONEY TRACKER) Tj ET
+1.000 1.000 0.980 rg BT /F2 34 Tf 42.00 644.00 Td (Need vs. Want) Tj ET
+0.710 0.920 0.770 rg BT /F1 20 Tf 42.00 601.00 Td (Program and workflow guide) Tj ET
+0.810 0.860 0.820 rg BT /F1 11 Tf 42.00 565.00 Td (A simple browser app for recording everyday expenses, seeing where) Tj ET
+0.810 0.860 0.820 rg BT /F1 11 Tf 42.00 548.00 Td (they belong, and keeping a clear view of spending in Indian rupees.) Tj ET
+0.130 0.210 0.160 rg 42.00 454.00 164.00 54.00 re f
+0.130 0.210 0.160 rg 224.00 454.00 164.00 54.00 re f
+0.130 0.210 0.160 rg 406.00 454.00 164.00 54.00 re f
+0.710 0.920 0.770 rg BT /F2 8 Tf 56.00 485.00 Td (RECORD) Tj ET
+1.000 1.000 0.980 rg BT /F1 9 Tf 56.00 468.00 Td (Name + amount) Tj ET
+0.950 0.730 0.490 rg BT /F2 8 Tf 238.00 485.00 Td (REFLECT) Tj ET
+1.000 1.000 0.980 rg BT /F1 9 Tf 238.00 468.00 Td (Need or Want) Tj ET
+0.790 0.700 0.940 rg BT /F2 8 Tf 420.00 485.00 Td (REVIEW) Tj ET
+1.000 1.000 0.980 rg BT /F1 9 Tf 420.00 468.00 Td (Totals + mix) Tj ET
+0.130 0.180 0.150 rg BT /F2 16 Tf 42.00 393.00 Td (What the program does) Tj ET
+0.390 0.450 0.410 rg BT /F1 9 Tf 42.00 377.00 Td (A lightweight single-page app designed for quick daily use.) Tj ET
+0.200 0.430 0.300 rg 42.00 391.00 4.00 4.00 re f
+0.390 0.450 0.410 rg BT /F1 9.5 Tf 55.00 389.00 Td (Adds an expense with a name, positive amount, category, and date.) Tj ET
+0.200 0.430 0.300 rg 42.00 372.00 4.00 4.00 re f
+0.390 0.450 0.410 rg BT /F1 9.5 Tf 55.00 370.00 Td (Shows separate Needs and Wants lists, per-category totals, and an) Tj ET
+0.390 0.450 0.410 rg BT /F1 9.5 Tf 55.00 356.00 Td (overall total.) Tj ET
+0.200 0.430 0.300 rg 42.00 339.00 4.00 4.00 re f
+0.390 0.450 0.410 rg BT /F1 9.5 Tf 55.00 337.00 Td (Summarizes the proportion of spending assigned to each category.) Tj ET
+0.200 0.430 0.300 rg 42.00 320.00 4.00 4.00 re f
+0.390 0.450 0.410 rg BT /F1 9.5 Tf 55.00 318.00 Td (Saves expense entries and the chosen light/dark theme in this browser.) Tj ET
+0.130 0.180 0.150 rg BT /F2 16 Tf 42.00 293.00 Td (How the app is assembled) Tj ET
+0.390 0.450 0.410 rg BT /F1 9 Tf 42.00 277.00 Td (The interface is split into focused React modules.) Tj ET
+1.000 1.000 0.980 rg 42.00 100.00 164.00 93.00 re f
+0.860 0.890 0.850 RG 0.8 w 42.00 100.00 164.00 93.00 re S
+0.200 0.430 0.300 rg 42.00 100.00 3.00 93.00 re f
+0.200 0.430 0.300 rg BT /F2 7 Tf 55.00 174.00 Td (PAGE STATE) Tj ET
+0.130 0.180 0.150 rg BT /F2 11 Tf 55.00 155.00 Td (BudgetPage) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 55.00 138.00 Td (Owns expenses, storage,) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 55.00 126.00 Td (totals, and composition.) Tj ET
+1.000 1.000 0.980 rg 224.00 100.00 164.00 93.00 re f
+0.860 0.890 0.850 RG 0.8 w 224.00 100.00 164.00 93.00 re S
+0.760 0.480 0.240 rg 224.00 100.00 3.00 93.00 re f
+0.760 0.480 0.240 rg BT /F2 7 Tf 237.00 174.00 Td (INPUT) Tj ET
+0.130 0.180 0.150 rg BT /F2 11 Tf 237.00 155.00 Td (ExpenseForm) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 237.00 138.00 Td (Collects and checks a new) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 237.00 126.00 Td (expense.) Tj ET
+1.000 1.000 0.980 rg 406.00 100.00 164.00 93.00 re f
+0.860 0.890 0.850 RG 0.8 w 406.00 100.00 164.00 93.00 re S
+0.430 0.340 0.600 rg 406.00 100.00 3.00 93.00 re f
+0.430 0.340 0.600 rg BT /F2 7 Tf 419.00 174.00 Td (PRESENTATION) Tj ET
+0.130 0.180 0.150 rg BT /F2 11 Tf 419.00 155.00 Td (Lists + overview) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 419.00 138.00 Td (Renders entries, totals,) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 419.00 126.00 Td (and spending mix.) Tj ET
+0.390 0.450 0.410 rg BT /F1 8 Tf 42.00 75.00 Td (React 19  /  Vite 6  /  JavaScript  /  CSS  /  Browser localStorage) Tj ET
+0.860 0.890 0.850 RG 0.80 w 42.00 42.00 m 570.00 42.00 l S
+0.390 0.450 0.410 rg BT /F2 7.5 Tf 42.00 26.00 Td (NEED VS. WANT BUDGETER  |  BUILD + WORKFLOW) Tj ET
+0.200 0.430 0.300 rg BT /F2 8 Tf 550.00 26.00 Td (1 / 3) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4358 >>
+stream
+0.960 0.960 0.930 rg 0.00 0.00 612.00 792.00 re f
+0.200 0.430 0.300 rg 0.00 783.00 612.00 9.00 re f
+0.200 0.430 0.300 rg BT /F2 8 Tf 42.00 746.00 Td (LITTLE LEDGER  /  PROGRAM GUIDE) Tj ET
+0.390 0.450 0.410 rg BT /F2 8 Tf 430.00 746.00 Td (USER WORKFLOW) Tj ET
+0.860 0.890 0.850 RG 0.80 w 42.00 733.00 m 570.00 733.00 l S
+0.130 0.180 0.150 rg BT /F2 23 Tf 42.00 700.00 Td (From purchase to a clearer picture) Tj ET
+0.390 0.450 0.410 rg BT /F1 10 Tf 42.00 675.00 Td (Each entry follows a short path. Totals and the visual mix are derived from the) Tj ET
+0.390 0.450 0.410 rg BT /F1 10 Tf 42.00 660.00 Td (same saved expense list.) Tj ET
+1.000 1.000 0.980 rg 42.00 577.00 528.00 58.00 re f
+0.860 0.890 0.850 RG 0.8 w 42.00 577.00 528.00 58.00 re S
+0.200 0.430 0.300 rg 42.00 577.00 4.00 58.00 re f
+0.930 0.950 0.920 rg 57.00 596.00 28.00 22.00 re f
+0.200 0.430 0.300 rg BT /F2 8 Tf 63.00 603.00 Td (01) Tj ET
+0.130 0.180 0.150 rg BT /F2 11 Tf 99.00 614.00 Td (Describe it) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 99.00 597.00 Td (Type a short expense name, such as groceries, transit, or a coffee.) Tj ET
+1.000 1.000 0.980 rg 42.00 507.00 528.00 58.00 re f
+0.860 0.890 0.850 RG 0.8 w 42.00 507.00 528.00 58.00 re S
+0.760 0.480 0.240 rg 42.00 507.00 4.00 58.00 re f
+0.930 0.950 0.920 rg 57.00 526.00 28.00 22.00 re f
+0.760 0.480 0.240 rg BT /F2 8 Tf 63.00 533.00 Td (02) Tj ET
+0.130 0.180 0.150 rg BT /F2 11 Tf 99.00 544.00 Td (Enter rupees) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 99.00 527.00 Td (Enter a positive amount. The interface displays values as INR with Indian) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 99.00 515.00 Td (number grouping.) Tj ET
+1.000 1.000 0.980 rg 42.00 437.00 528.00 58.00 re f
+0.860 0.890 0.850 RG 0.8 w 42.00 437.00 528.00 58.00 re S
+0.430 0.340 0.600 rg 42.00 437.00 4.00 58.00 re f
+0.930 0.950 0.920 rg 57.00 456.00 28.00 22.00 re f
+0.430 0.340 0.600 rg BT /F2 8 Tf 63.00 463.00 Td (03) Tj ET
+0.130 0.180 0.150 rg BT /F2 11 Tf 99.00 474.00 Td (Choose a category) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 99.00 457.00 Td (Mark it Need for an essential purchase or Want for an optional purchase.) Tj ET
+1.000 1.000 0.980 rg 42.00 367.00 528.00 58.00 re f
+0.860 0.890 0.850 RG 0.8 w 42.00 367.00 528.00 58.00 re S
+0.200 0.430 0.300 rg 42.00 367.00 4.00 58.00 re f
+0.930 0.950 0.920 rg 57.00 386.00 28.00 22.00 re f
+0.200 0.430 0.300 rg BT /F2 8 Tf 63.00 393.00 Td (04) Tj ET
+0.130 0.180 0.150 rg BT /F2 11 Tf 99.00 404.00 Td (Add to the ledger) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 99.00 387.00 Td (The form creates an entry with a unique ID and the current date, then) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 99.00 375.00 Td (updates the page.) Tj ET
+1.000 1.000 0.980 rg 42.00 297.00 528.00 58.00 re f
+0.860 0.890 0.850 RG 0.8 w 42.00 297.00 528.00 58.00 re S
+0.760 0.480 0.240 rg 42.00 297.00 4.00 58.00 re f
+0.930 0.950 0.920 rg 57.00 316.00 28.00 22.00 re f
+0.760 0.480 0.240 rg BT /F2 8 Tf 63.00 323.00 Td (05) Tj ET
+0.130 0.180 0.150 rg BT /F2 11 Tf 99.00 334.00 Td (Review the summary) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 99.00 317.00 Td (The category lists, totals, and Need/Want spending mix update from the) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 99.00 305.00 Td (entry.) Tj ET
+1.000 1.000 0.980 rg 42.00 227.00 528.00 58.00 re f
+0.860 0.890 0.850 RG 0.8 w 42.00 227.00 528.00 58.00 re S
+0.430 0.340 0.600 rg 42.00 227.00 4.00 58.00 re f
+0.930 0.950 0.920 rg 57.00 246.00 28.00 22.00 re f
+0.430 0.340 0.600 rg BT /F2 8 Tf 63.00 253.00 Td (06) Tj ET
+0.130 0.180 0.150 rg BT /F2 11 Tf 99.00 264.00 Td (Remove if needed) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 99.00 247.00 Td (Use the remove control on an entry. The totals and saved data update) Tj ET
+0.390 0.450 0.410 rg BT /F1 8.5 Tf 99.00 235.00 Td (accordingly.) Tj ET
+0.900 0.940 0.890 rg 42.00 114.00 528.00 52.00 re f
+0.200 0.430 0.300 rg BT /F2 8 Tf 57.00 145.00 Td (THEME CONTROL) Tj ET
+0.130 0.180 0.150 rg BT /F1 8.5 Tf 57.00 129.00 Td (Switch between Light and Dark in the header. The chosen appearance is remembered for the) Tj ET
+0.130 0.180 0.150 rg BT /F1 8.5 Tf 57.00 117.00 Td (next visit in this browser.) Tj ET
+0.860 0.890 0.850 RG 0.80 w 42.00 42.00 m 570.00 42.00 l S
+0.390 0.450 0.410 rg BT /F2 7.5 Tf 42.00 26.00 Td (NEED VS. WANT BUDGETER  |  BUILD + WORKFLOW) Tj ET
+0.200 0.430 0.300 rg BT /F2 8 Tf 550.00 26.00 Td (2 / 3) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 4960 >>
+stream
+0.960 0.960 0.930 rg 0.00 0.00 612.00 792.00 re f
+0.200 0.430 0.300 rg 0.00 783.00 612.00 9.00 re f
+0.200 0.430 0.300 rg BT /F2 8 Tf 42.00 746.00 Td (LITTLE LEDGER  /  PROGRAM GUIDE) Tj ET
+0.390 0.450 0.410 rg BT /F2 8 Tf 430.00 746.00 Td (DATA + RUNNING) Tj ET
+0.860 0.890 0.850 RG 0.80 w 42.00 733.00 m 570.00 733.00 l S
+0.130 0.180 0.150 rg BT /F2 23 Tf 42.00 700.00 Td (Inside the data and development flow) Tj ET
+0.390 0.450 0.410 rg BT /F1 10 Tf 42.00 675.00 Td (There is no backend in this version. React state drives the view; browser storage) Tj ET
+0.390 0.450 0.410 rg BT /F1 10 Tf 42.00 660.00 Td (keeps entries and appearance on the current device.) Tj ET
+0.130 0.180 0.150 rg BT /F2 16 Tf 42.00 625.00 Td (Expense lifecycle) Tj ET
+0.390 0.450 0.410 rg BT /F1 9 Tf 42.00 609.00 Td (The same list is the source for rendering, totals, and persistence.) Tj ET
+1.000 1.000 0.980 rg 42.00 525.00 120.00 58.00 re f
+0.860 0.890 0.850 RG 0.8 w 42.00 525.00 120.00 58.00 re S
+0.200 0.430 0.300 rg BT /F2 7 Tf 52.00 560.00 Td (FORM SUBMIT) Tj ET
+0.130 0.180 0.150 rg BT /F1 8 Tf 52.00 541.00 Td (Validate fields) Tj ET
+1.000 1.000 0.980 rg 178.00 525.00 120.00 58.00 re f
+0.860 0.890 0.850 RG 0.8 w 178.00 525.00 120.00 58.00 re S
+0.760 0.480 0.240 rg BT /F2 7 Tf 188.00 560.00 Td (REACT STATE) Tj ET
+0.130 0.180 0.150 rg BT /F1 8 Tf 188.00 541.00 Td (Add or remove entry) Tj ET
+1.000 1.000 0.980 rg 314.00 525.00 120.00 58.00 re f
+0.860 0.890 0.850 RG 0.8 w 314.00 525.00 120.00 58.00 re S
+0.430 0.340 0.600 rg BT /F2 7 Tf 324.00 560.00 Td (DERIVED VIEW) Tj ET
+0.130 0.180 0.150 rg BT /F1 8 Tf 324.00 541.00 Td (Lists + totals + mix) Tj ET
+1.000 1.000 0.980 rg 450.00 525.00 120.00 58.00 re f
+0.860 0.890 0.850 RG 0.8 w 450.00 525.00 120.00 58.00 re S
+0.200 0.430 0.300 rg BT /F2 7 Tf 460.00 560.00 Td (LOCAL STORAGE) Tj ET
+0.130 0.180 0.150 rg BT /F1 8 Tf 460.00 541.00 Td (Save across reloads) Tj ET
+0.390 0.450 0.410 RG 1.50 w 166.00 554.00 m 176.00 554.00 l S
+0.390 0.450 0.410 RG 1.50 w 172.00 558.00 m 176.00 554.00 l S
+0.390 0.450 0.410 RG 1.50 w 172.00 550.00 m 176.00 554.00 l S
+0.390 0.450 0.410 RG 1.50 w 302.00 554.00 m 312.00 554.00 l S
+0.390 0.450 0.410 RG 1.50 w 308.00 558.00 m 312.00 554.00 l S
+0.390 0.450 0.410 RG 1.50 w 308.00 550.00 m 312.00 554.00 l S
+0.390 0.450 0.410 RG 1.50 w 438.00 554.00 m 448.00 554.00 l S
+0.390 0.450 0.410 RG 1.50 w 444.00 558.00 m 448.00 554.00 l S
+0.390 0.450 0.410 RG 1.50 w 444.00 550.00 m 448.00 554.00 l S
+0.130 0.180 0.150 rg BT /F2 16 Tf 42.00 495.00 Td (Stored expense shape) Tj ET
+0.390 0.450 0.410 rg BT /F1 9 Tf 42.00 479.00 Td (Amounts are numeric rupee values; category is either need or want.) Tj ET
+0.120 0.160 0.150 rg 42.00 390.00 528.00 82.00 re f
+0.710 0.920 0.770 rg BT /F1 8 Tf 58.00 454.00 Td ({) Tj ET
+1.000 1.000 0.980 rg BT /F1 8 Tf 58.00 444.00 Td (  "id": "unique-id",) Tj ET
+1.000 1.000 0.980 rg BT /F1 8 Tf 58.00 434.00 Td (  "name": "Weekly groceries",) Tj ET
+1.000 1.000 0.980 rg BT /F1 8 Tf 58.00 424.00 Td (  "amount": 1250.50,) Tj ET
+1.000 1.000 0.980 rg BT /F1 8 Tf 58.00 414.00 Td (  "category": "need",) Tj ET
+1.000 1.000 0.980 rg BT /F1 8 Tf 58.00 404.00 Td (  "date": "2026-11-27") Tj ET
+0.710 0.920 0.770 rg BT /F1 8 Tf 58.00 394.00 Td (}) Tj ET
+0.130 0.180 0.150 rg BT /F2 16 Tf 42.00 363.00 Td (Run the project) Tj ET
+0.390 0.450 0.410 rg BT /F1 9 Tf 42.00 347.00 Td (Run these commands from the project folder.) Tj ET
+0.120 0.160 0.150 rg 42.00 278.00 528.00 54.00 re f
+0.710 0.920 0.770 rg BT /F2 9 Tf 58.00 310.00 Td (npm install) Tj ET
+1.000 1.000 0.980 rg BT /F2 9 Tf 58.00 293.00 Td (npm run dev) Tj ET
+0.820 0.870 0.830 rg BT /F1 8.5 Tf 292.00 310.00 Td (Use npm run build to create the) Tj ET
+0.820 0.870 0.830 rg BT /F1 8.5 Tf 292.00 297.00 Td (production bundle.) Tj ET
+0.820 0.870 0.830 rg BT /F1 8.5 Tf 292.00 293.00 Td (Vite prints the local development URL in) Tj ET
+0.820 0.870 0.830 rg BT /F1 8.5 Tf 292.00 280.00 Td (the terminal.) Tj ET
+0.130 0.180 0.150 rg BT /F2 16 Tf 42.00 258.00 Td (Project boundaries to know) Tj ET
+0.200 0.430 0.300 rg 42.00 252.00 4.00 4.00 re f
+0.390 0.450 0.410 rg BT /F1 9.5 Tf 55.00 250.00 Td (Data is saved only in the current browser profile; it is not synced or) Tj ET
+0.390 0.450 0.410 rg BT /F1 9.5 Tf 55.00 236.00 Td (backed up remotely.) Tj ET
+0.200 0.430 0.300 rg 42.00 219.00 4.00 4.00 re f
+0.390 0.450 0.410 rg BT /F1 9.5 Tf 55.00 217.00 Td (Clearing site storage removes saved expenses and theme preference.) Tj ET
+0.200 0.430 0.300 rg 42.00 200.00 4.00 4.00 re f
+0.390 0.450 0.410 rg BT /F1 9.5 Tf 55.00 198.00 Td (Currency display is INR. Values are formatted for India; the app does not) Tj ET
+0.390 0.450 0.410 rg BT /F1 9.5 Tf 55.00 184.00 Td (perform currency conversion.) Tj ET
+0.860 0.890 0.850 RG 0.80 w 42.00 42.00 m 570.00 42.00 l S
+0.390 0.450 0.410 rg BT /F2 7.5 Tf 42.00 26.00 Td (NEED VS. WANT BUDGETER  |  BUILD + WORKFLOW) Tj ET
+0.200 0.430 0.300 rg BT /F2 8 Tf 550.00 26.00 Td (3 / 3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000000279 00000 n 
+0000004487 00000 n 
+0000004623 00000 n 
+0000009033 00000 n 
+0000009169 00000 n 
+0000014181 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+14318
+%%EOF
